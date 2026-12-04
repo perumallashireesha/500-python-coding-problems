@@ -7,6 +7,7 @@ while(n>0):
 print(count)
 
 # 0 is also a digit but in output if u enter 0 initially it doesnt display as digit 1 thats why we does some changes
+
 n=int(input("enter the number:"))
 count=0
 if(n==0):
